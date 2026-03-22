@@ -1,0 +1,17 @@
+# Bayesian Network Meta-Analysis Pipeline
+# IMPORTANT: Install JAGS before installing R packages
+# JAGS download: https://sourceforge.net/projects/mcmc-jags/
+#
+# Then install R packages with:
+# install.packages(c("gemtc", "rjags", "ggplot2", "dplyr",
+#                    "tidyr", "reshape2", "scales", "knitr", "meta"))
+
+gemtc
+rjags
+ggplot2
+dplyr
+tidyr
+reshape2
+scales
+knitr
+meta
